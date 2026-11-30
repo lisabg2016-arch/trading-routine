@@ -107,3 +107,9 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - OJO régimen al filo: un día más como el de ayer pone SPY sobre SMA200. Lección 11/19: NO recomprar el core en la apertura con SPY a ±0.5-1% de la SMA200; exigir cierre(s) por encima con margen antes de reentrar.
 - Noticias: ABBV — FDA aprueba RINVOQ para vitíligo no segmentario (11/23 tarde, positivo) + elegible en compra nacional de anticuerpos de China; 288.33 sobre SMA50 278.8/SMA200 240.3, la más fuerte del libro. CVX — sin noticia nueva; 206.12 bajo SMA50 213.6, sobre SMA200 193.5; stop 205 a ~0.5-1% -> probable salida por stop si cede. Earnings de ambas ~fin ene/feb (lejos).
 - Ideas: ninguna (G11 régimen bajista -> no abrir nuevas). Solo gestionar con stops GTC.
+
+## 2026-11-30 (pre-mercado)
+- Contexto: SPY 728.86 (cierre IEX 11/27, +1.7% en sesión corta) vs SMA200 730.96 -> -0.3%, régimen BAJISTA pero al filo; bajo SMA50 757.3. QQQ 650.81 -4.7% bajo SMA200 682.7 (tech sigue débil). Semana previa: 718.9 / 716.7 / 728.9. Web no devolvió crónica de futuros del 11/30.
+- Lección vigente (11/19): NO recomprar core en la apertura con SPY a ±0.5-1% de la SMA200; exigir cierre(s) por encima con margen antes de reentrar. Hoy SPY -0.3% -> no aplicar core aunque abra arriba.
+- Noticias: CVX — BNP sube target 224->240 (11/30, positivo); swap de activos con Woodside ($757M) completado; estrategia "plateau" en shale (FCF); NEGATIVO: investigación por emisiones de metano (Gorgon LNG, alerta ONU, 11/25; supuestas liberaciones deliberadas, 11/27) -> riesgo regulatorio/reputacional, no rompe tesis; stop 205 protege. 212.59 bajo SMA50 213.6, sobre SMA200 194.0, recuperándose. ABBV — sin noticia nueva; 291.79 (pico 300.34 el 11/24), sobre SMA50 280.9/SMA200 241.5. Earnings de ambas ~fin ene/feb (lejos).
+- Ideas: ninguna (G11 régimen bajista -> no abrir nuevas). Solo gestionar con stops GTC.
