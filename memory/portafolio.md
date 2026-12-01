@@ -3,12 +3,12 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-11-24 pre-mercado (martes). Equity $93,737 (+0.08% vs cierre previo $93,661; -6.3% desde ~$100k inicial), efectivo $84,510 (~90%).
-- Cuenta: PAPER, ACTIVE. Posiciones (libro activo, sin core): ABBV 16 @282.42 (+3.3%, 291.81), CVX 22 @214.79 (-3.5%, 207.17).
-- Órdenes abiertas: stop ABBV 277.00 GTC, stop CVX 205.00 GTC (~1% bajo precio). Ambos verificados.
-- Fills desde 11/23 pre-mercado: ninguno.
-- Nuevas semana del 11/23: 0 de 3.
-- Régimen: BAJISTA. SPY 722.56 cierre IEX 11/23 (+4.6% rebote) < SMA200 730.4 (-1.1%); QQQ 651.18 (+6.8%) < SMA200 682.3 (-4.6%). Core en efectivo; NO abrir nuevas.
+- Fecha/hora: 2026-12-01 pre-mercado (martes). Equity $93,859 (+0.03% vs cierre previo $93,831; -6.1% desde ~$100k inicial), efectivo $84,510 (~90%).
+- Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE. Posiciones (libro activo, sin core): ABBV 16 @282.42 (+2.7%, 290.08), CVX 22 @214.79 (-0.4%, 213.98).
+- Órdenes abiertas: stop ABBV 284.50 GTC (subido; asegura ~+0.7%), stop CVX 205.00 GTC. Ambos verificados.
+- Fills desde 11/24: ninguno.
+- Nuevas semana del 11/30: 0 de 3.
+- Régimen: AL FILO. SPY 732.13 cierre IEX 11/30 vs SMA200 731.2 (+0.13%, nominalmente sobre), bajo SMA50 756.7; QQQ 658.03 < SMA200 683.0 (-3.7%). Core en efectivo; por lección 11/19 NO recomprar core ni abrir nuevas hasta confirmar cierre(s) con margen (>~1%) sobre SMA200.
 - Nota: instrumento core aparece como SPYM en Alpaca (SPLG renombrado).
 
 ## 2026-10-29 (pre-mercado)
