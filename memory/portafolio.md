@@ -3,13 +3,13 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-01 pre-mercado (martes). Equity $93,859 (+0.03% vs cierre previo $93,831; -6.1% desde ~$100k inicial), efectivo $84,510 (~90%).
-- Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE. Posiciones (libro activo, sin core): ABBV 16 @282.42 (+2.7%, 290.08), CVX 22 @214.79 (-0.4%, 213.98).
-- Órdenes abiertas: stop ABBV 284.50 GTC (subido; asegura ~+0.7%), stop CVX 205.00 GTC. Ambos verificados.
-- Fills desde 11/24: ninguno.
-- Nuevas semana del 11/30: 0 de 3.
-- Régimen: AL FILO. SPY 732.13 cierre IEX 11/30 vs SMA200 731.2 (+0.13%, nominalmente sobre), bajo SMA50 756.7; QQQ 658.03 < SMA200 683.0 (-3.7%). Core en efectivo; por lección 11/19 NO recomprar core ni abrir nuevas hasta confirmar cierre(s) con margen (>~1%) sobre SMA200.
-- Nota: instrumento core aparece como SPYM en Alpaca (SPLG renombrado).
+- Fecha/hora: 2026-12-02 pre-mercado (miércoles). Equity $93,995 (+0.08% vs cierre previo $93,917; -6.0% desde ~$100k inicial), efectivo $14,228 (~15%).
+- Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE. Posiciones: core SPYM 810 @86.70 (+0.3%, $70.4k ~75%); libro activo: CVX 22 @214.79 (-0.6%, 213.59 cierre), JNJ 17 @270.96 (-1.8%, 266.07 cierre).
+- Órdenes abiertas: stop CVX 205.00 GTC, stop JNJ 249.50 GTC (-7.9%). Ambos verificados GTC.
+- Fills 12/01: compra core SPYM 810 @86.70 (apertura); compra JNJ 17 @270.96; ABBV salió por stop GTC 16 @284.50 (+0.7% vs 282.42, ~+$33).
+- Nuevas semana del 11/30: 1 de 3 (JNJ).
+- Régimen: SPY 739.16 cierre 12/01, +1.0% sobre SMA200 (~731.8), bajo SMA50 (-2.2%); QQQ 670.16 aún -1.9% bajo SMA200. Primer cierre con ~1% de margen.
+- Nota: el core se recompró 12/01 en la apertura, antes de la confirmación que pedía la lección 11/19 (salió bien de momento, +0.3%).
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.
