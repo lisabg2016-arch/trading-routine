@@ -113,3 +113,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - Noticias posiciones: ABBV — Morgan Stanley la saca de su lista de recomendadas (11/30, negativo leve); Allergan estudio estético (neutral). 290.9 sobre SMA50 281.4/SMA200 241.8; stop 284.50 GTC protege ganancia. CVX — pozo exploratorio en Namibia, swap de activos con Woodside completado, ajuste de target BNP (dirección no confirmada); 212.1 ~en SMA50 213.7, sobre SMA200 194.2. Earnings de ambas ~fin ene/feb (lejos).
 - Watchlist: AVGO añadida a lista de alta convicción de Morgan Stanley (11/30) — interesante, pero semis con QQQ bajo SMA200 y RECOM/target/earnings no confirmables en vivo -> fallo-cerrado. JPM: ajuste de target Jefferies (dirección no confirmada). XOM: retraso Golden Pass LNG Tren 2 a Q1 2027 (negativo leve). COST: BTIG sube target a 1,275. LLY: UBS ajusta target a 1,720.
 - Ideas: ninguna operable hoy (régimen no confirmado + fallo-cerrado en G13-15). Si SPY cierra con margen >~1% sobre SMA200 2 sesiones, re-evaluar core y candidatas (AVGO, COST, LLY a vigilar).
+
+## 2026-12-03 (pre-mercado)
+- Contexto: SPY 738.85 (cierre IEX 12/2, ~plano) sobre SMA200 734.2 (+0.64%), bajo SMA50 755.3. QQQ 666.21 bajo SMA200 684.6 (-2.7%). Rebote desde 690 (11/20) continúa pero sin margen claro; tech rezagada. Web no devolvió crónica de mercado del 12/2.
+- Noticias posiciones:
+  - JNJ — NEGATIVO: 12/1 22:31 (tras la compra) recorta guía de EPS ajustado 2026 a $10.15-10.25 (antes $11.05-11.15, ~-8%). Motivo no confirmado (posible cargo por IPR&D/adquisición). Mercado lo absorbió: 266.07 -> 267.58 el 12/2. Positivo: Ph2b ICOTYDE Crohn, Fast Track JNJ-19001, datos INLEXZO 24m; Goldman sube target 280->282. Ya en el libro: G17 aplica a compras; no promediar/añadir; stop 249.50 GTC protege. Vigilar si la guía refleja deterioro operativo (=tesis rota) o solo cargo contable.
+  - ABBV — positivo: Ph2 bretisilocin (depresión) pasa a Ph3; Ph3 UBRELVY migraña menstrual positivo. 286.3, sobre SMA50 282.8.
+  - CVX — Piper Sandler sube target 243->262; capex 2027 $18.5-19.5B (giro a upstream internacional). 215.68 ~en SMA50.
+  - KO — alianza Regal (neutral). 94.6 sobre SMA50 92.9.
+- Watchlist: AVGO reporta pronto (Oppenheimer/Mizuho "ahead of earnings"; Mizuho baja target 530->475) -> G15 bloquea. COST ventas noviembre publicadas; Truist ajusta target. LLY: aviso de límite de suministro Mounjaro en Japón (negativo leve).
+- Ideas: NINGUNA — límite de 3 nuevas/semana (G4) ya usado; caja ~5%; régimen con margen fino.

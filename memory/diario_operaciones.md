@@ -104,3 +104,9 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 ## 2026-12-01 (pre-mercado)
 - Sin fills desde 11/24. Equity $93,859 (+0.03%), efectivo $84,510. ABBV +2.7% (stop GTC subido a 284.50), CVX -0.4% (stop GTC 205). Ambos GTC verificados.
 - Régimen al filo (SPY +0.13% sobre SMA200, QQQ -3.7% bajo): sin nuevas ni recompra del core hasta confirmación con margen. Sin órdenes en pre-mercado.
+
+## 2026-12-03 (pre-mercado)
+- Fills detectados 12/1-12/2 (rutinas de operación): 12/1 compra core SPYM 810 @86.70 (apertura, con SPY solo +0.13% sobre SMA200 — contradice la lección 11/19 de exigir margen >~1%); 12/1 compra JNJ 17 @270.96 (stop GTC 249.50); 12/1 ABBV salió por stop GTC 16 @~284.50 (+0.7%); 12/2 recompra ABBV 16 @289.29 (stop GTC 267.70, -7.5%) y compra KO 49 @94.89 (stop GTC 87.60, -7.7%).
+- Equity $93,092 (-0.86%), efectivo $4,950. Nuevas semana: 3 de 3 -> límite G4 alcanzado.
+- Revisar en la review semanal: (a) recompra del core al filo de la SMA200; (b) re-entrada de ABBV al día siguiente del stop a precio más alto; (c) KO estaba sobre su target en jul — confirmar que G14 se verificó en vivo; (d) JNJ recortó guía EPS 2026 la tarde de la compra (ver diario_investigacion).
+- Sin órdenes en pre-mercado.
