@@ -3,14 +3,14 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-03 pre-mercado (jueves). Equity $93,092 (-0.86% vs cierre previo $93,902; -6.9% desde ~$100k inicial), efectivo $4,950 (~5%; ~95% invertido).
+- Fecha/hora: 2026-12-04 pre-mercado (viernes). Equity $93,673 (-0.14% vs cierre previo $93,803; -6.3% desde ~$100k inicial), efectivo $4,950 (~5%; ~95% invertido).
 - Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE.
-- Core: SPYM 810 @86.70 (comprado 12/1 apertura, -0.7%). Sin stop (gobernado por régimen 200D).
-- Libro activo (4): ABBV 16 @289.29 (re-entrada 12/2, -1.3%), CVX 22 @214.79 (-0.5%), JNJ 17 @270.96 (12/1, -1.5%), KO 49 @94.89 (12/2, -0.6%).
+- Core: SPYM 810 @86.70 (comprado 12/1, -0.2%). Sin stop (gobernado por régimen 200D).
+- Libro activo (4): ABBV 16 @289.29 (+0.4%), CVX 22 @214.79 (-0.5%), JNJ 17 @270.96 (-0.9%), KO 49 @94.89 (+1.0%).
 - Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
-- Fills desde 12/1: 12/1 compra SPYM 810 @86.70, JNJ 17 @270.96; ABBV salió por stop 16 @~284.50 (+0.7% vs 282.42); 12/2 recompra ABBV 16 @289.29, compra KO 49 @94.89.
+- Sin fills desde 12/3.
 - Nuevas semana del 11/30: 3 de 3 (JNJ, ABBV, KO) -> LÍMITE ALCANZADO (G4), no más nuevas hasta el lunes 12/7.
-- Régimen: SPY 738.85 (cierre IEX 12/2) vs SMA200 734.2 (+0.64%, sobre), bajo SMA50 755.3; QQQ 666.21 < SMA200 684.6 (-2.7%). Alcista nominal, margen fino.
+- Régimen: SPY 739.03 (cierre IEX 12/3) vs SMA200 734.4 (+0.63%), bajo SMA50 754.7; QQQ 672.10 < SMA200 685.0 (-1.9%). Alcista nominal, margen fino.
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.

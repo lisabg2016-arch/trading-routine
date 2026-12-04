@@ -110,3 +110,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Equity $93,092 (-0.86%), efectivo $4,950. Nuevas semana: 3 de 3 -> límite G4 alcanzado.
 - Revisar en la review semanal: (a) recompra del core al filo de la SMA200; (b) re-entrada de ABBV al día siguiente del stop a precio más alto; (c) KO estaba sobre su target en jul — confirmar que G14 se verificó en vivo; (d) JNJ recortó guía EPS 2026 la tarde de la compra (ver diario_investigacion).
 - Sin órdenes en pre-mercado.
+
+## 2026-12-04 (pre-mercado)
+- Sin fills desde 12/3. Equity $93,673 (-0.14% vs cierre previo $93,803), efectivo $4,950. ABBV +0.4%, CVX -0.5%, JNJ -0.9%, KO +1.0%, SPYM core -0.2% (precios Alpaca). Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
+- KO: downgrade Deutsche Bank a Hold (12/4) -> no añadir; stop protege. G4 límite alcanzado. Sin órdenes en pre-mercado.

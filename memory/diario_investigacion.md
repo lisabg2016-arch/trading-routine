@@ -123,3 +123,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - KO — alianza Regal (neutral). 94.6 sobre SMA50 92.9.
 - Watchlist: AVGO reporta pronto (Oppenheimer/Mizuho "ahead of earnings"; Mizuho baja target 530->475) -> G15 bloquea. COST ventas noviembre publicadas; Truist ajusta target. LLY: aviso de límite de suministro Mounjaro en Japón (negativo leve).
 - Ideas: NINGUNA — límite de 3 nuevas/semana (G4) ya usado; caja ~5%; régimen con margen fino.
+
+## 2026-12-04 (pre-mercado)
+- Contexto: SPY 739.03 (cierre IEX 12/3, +0.03%) sobre SMA200 734.4 (+0.63%), bajo SMA50 754.7. QQQ 672.10 (+0.9%) bajo SMA200 685.0 (-1.9%, acercándose). Régimen alcista nominal, margen fino (sin cambios vs ayer).
+- Noticias posiciones:
+  - KO — NEGATIVO: Deutsche Bank la baja a Hold desde Buy (12/4 ~6:30 ET). Ya en el libro: G17 aplica a compras; no añadir. No rompe tesis por sí sola (tendencia sana: 94.82 sobre SMA50 93.1/SMA200 84.6); stop GTC 87.60 protege. Vigilar reacción en apertura. Refuerza la duda de la review sobre G14 (KO estaba sobre target en jul).
+  - JNJ — positivos: Ph3 erdafitinib intravesical positivo, plataforma MONARCH urología, datos INLEXZO 24m. Pero precio 264.34 (-1.2%) ya bajo SMA50 267.8; posición -2.4%. Guía EPS recortada 12/1 sigue sin motivo confirmado.
+  - CVX — 212.37 (-1.5%) bajo SMA50 215.8; capex 2027 y target Piper 262 ya conocidos. (Noticias "Carvolix" = otra empresa, mal etiquetada.)
+  - ABBV — rutina (VYALEV Quebec). 285.6, sobre SMA50 283.2.
+- Watchlist: BAC downgrade Morgan Stanley a Equalweight (G17); HON downgrade DB a Hold (12/3); AVGO Fubon baja target 600->450 + earnings inminentes (G15); NVDA: Warren inicia referral penal de Huang (G17, evitar); MRK FDA acepta sBLAs KEYTRUDA endometrial (positivo).
+- Ideas: NINGUNA — límite 3 nuevas/semana (G4) ya usado hasta lunes 12/7; caja ~5%; régimen con margen fino.
