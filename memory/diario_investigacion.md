@@ -133,3 +133,15 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - ABBV — rutina (VYALEV Quebec). 285.6, sobre SMA50 283.2.
 - Watchlist: BAC downgrade Morgan Stanley a Equalweight (G17); HON downgrade DB a Hold (12/3); AVGO Fubon baja target 600->450 + earnings inminentes (G15); NVDA: Warren inicia referral penal de Huang (G17, evitar); MRK FDA acepta sBLAs KEYTRUDA endometrial (positivo).
 - Ideas: NINGUNA — límite 3 nuevas/semana (G4) ya usado hasta lunes 12/7; caja ~5%; régimen con margen fino.
+
+## 2026-12-07 (pre-mercado)
+- Contexto: viernes 12/4 caída: SPY 728.16 (-1.5%) BAJO SMA200 732.40 (-0.58%) y SMA50 753.9 -> régimen vuelve a BAJISTA (estuvo alcista nominal 12/1-12/3 con margen <0.7%). QQQ 654.57 (-2.6%) -4.3% bajo SMA200 684.3. Tech débil: MSFT RSI14 16 (-8.6% en 5d), NVDA -31% bajo SMA200, LRCX/AVGO/CAT/GOOGL muy bajo SMA200. Sin crónica de futuros del lunes confirmable.
+- Decisión core para la Apertura: la regla (estrategia.md) dice vender SPYM a efectivo con SPY<SMA200. Contra: margen -0.6% = zona de churn (11/19 perdió ~$1.4k recomprando/vendiendo al filo; 12/1 recompró con +0.13%). Sugerencia: aplicar la regla con histéresis (p.ej. vender si SPY sigue bajo SMA200 al cierre de hoy o cae >~1% bajo ella) y documentar; para la review: fijar una banda ±1% explícita para entrar/salir del core.
+- Noticias posiciones:
+  - KO — RBC sube target (12/7). Positivo; compensa parcialmente el downgrade DB de 12/4. 95.71 sobre SMA50 92.7.
+  - CVX — Jefferies sube target, Wells Fargo mantiene Buy, Mizuho sube target (12/4-12/5). Positivo. 212.30 ~bajo SMA50 214.5; stop 205 (-3.4% del precio).
+  - ABBV — AbbVie/Genmab retrasan la solicitud regulatoria en EE.UU. de epcoritamab (12/4, negativo leve). 289.35 sobre SMA50 283.3.
+  - JNJ — sin noticia nueva; rebotó a 268.36 (+1.5% el 12/4), ~en SMA50 266.6. Guía EPS 2026 recortada (12/1) sigue sin motivo confirmado.
+  - Earnings de las 4 ~fin ene/feb (lejos).
+- Watchlist (setups técnicos, NO operables por G11): LLY (William Blair inicia Outperform; orforglipron lanzado en China; +25.8% sobre SMA200, RSI 46 — pullback sano), MA/V (+22% sobre SMA200, RSI ~53, planos 5d), COST (Raymond James target 1,050->1,200; pero earnings ~mediados dic -> G15 probable bloqueo), PG (RSI 66, extendida +9% sobre SMA50).
+- Ideas: NINGUNA operable — G11 régimen bajista. Si SPY recupera SMA200 con margen >1% en 2 cierres, re-evaluar LLY/MA/V (re-checar RECOM/target/earnings en vivo).

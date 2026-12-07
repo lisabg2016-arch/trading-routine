@@ -114,3 +114,8 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 ## 2026-12-04 (pre-mercado)
 - Sin fills desde 12/3. Equity $93,673 (-0.14% vs cierre previo $93,803), efectivo $4,950. ABBV +0.4%, CVX -0.5%, JNJ -0.9%, KO +1.0%, SPYM core -0.2% (precios Alpaca). Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
 - KO: downgrade Deutsche Bank a Hold (12/4) -> no añadir; stop protege. G4 límite alcanzado. Sin órdenes en pre-mercado.
+
+## 2026-12-07 (pre-mercado)
+- Sin fills desde 12/3. Equity $93,000 (+0.07%), efectivo $4,950. ABBV +0.6%, CVX -0.8%, JNJ 0.0%, KO +1.6%, SPYM core -1.2%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
+- ALERTA régimen: SPY cerró 12/4 en 728.16, -0.58% BAJO SMA200 732.40 -> BAJISTA (G11: sin nuevas). Según estrategia el core SPYM se vende a efectivo; queda para la Apertura (pre-mercado no opera). Ojo churn (lección 11/19): margen de solo -0.6%.
+- Nuevas semana 12/7: 0 de 3. Sin órdenes en pre-mercado.
