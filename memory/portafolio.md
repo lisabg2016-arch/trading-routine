@@ -3,14 +3,13 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-07 pre-mercado (lunes). Equity $93,000 (+0.07% vs last_equity $92,930; -7.0% desde ~$100k inicial), efectivo $4,950 (~5%; ~95% invertido).
+- Fecha/hora: 2026-12-08 pre-mercado (martes). Equity $92,444 (-0.08% vs last_equity $92,522; -7.6% desde ~$100k inicial), efectivo $73,953 (~80%).
 - Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE.
-- Core: SPYM 810 @86.70 (-1.2%, 85.65). Sin stop (gobernado por régimen 200D). **SPY cerró 12/4 BAJO SMA200 -> regla dice core a efectivo (decide Apertura; ver diario_investigacion 12/7).**
-- Libro activo (4): ABBV 16 @289.29 (+0.6%), CVX 22 @214.79 (-0.8%), JNJ 17 @270.96 (0.0%), KO 49 @94.89 (+1.6%).
-- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
-- Sin fills desde 12/3.
-- Nuevas semana del 12/7: 0 de 3 (contador reiniciado). Pero régimen BAJISTA (G11) -> no abrir nuevas.
-- Régimen: SPY 728.16 (cierre IEX 12/4, -1.5%) vs SMA200 732.40 (-0.58%), bajo SMA50 753.9; QQQ 654.57 (-2.6%) < SMA200 684.3 (-4.3%). BAJISTA nominal, al filo.
+- Core: VENDIDO 12/7 (SPYM 810 @85.19, ~-1.7% / ~-$1.2k vs 86.70) por régimen bajista. Core en efectivo.
+- Libro activo (4): ABBV 16 @289.29 (0.0%), CVX 22 @214.79 (-0.7%), JNJ 17 @270.96 (-3.0%), KO 49 @94.89 (+1.1%).
+- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50 (subido desde 87.60).
+- Nuevas semana del 12/7: 0 de 3. Régimen BAJISTA (G11) -> no abrir nuevas.
+- Régimen: SPY 721.09 (cierre IEX 12/7, -1.0%) vs SMA200 734.8 (-1.9%), bajo SMA50; QQQ 644.13 -6.0% bajo SMA200 685.4. BAJISTA, ya con margen (>1%).
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.
@@ -43,3 +42,8 @@
 - ALERTA: caída fuerte el 11/05: SPY 733.43 (-4.3%), QQQ 648.05 (-6.3%). SPY a ~0.4% de su SMA200 (~730, IEX) -> régimen al borde de cambiar a BAJISTA. QQQ ya bajo SMA200 (~681).
 - Equity $96,797 (-3.7% desde $100,480 de 11/04; G9 aplica: no abrir nuevas), efectivo $10,310. SPY core 110.92 (-4.8%), MRK 34 @146.13 (-1.4%; stop GTC 134.50 única orden abierta).
 - Ideas: ninguna (régimen frágil + fallo-cerrado). Sin órdenes. Si SPY cierra < SMA200, el core se vende a efectivo (estrategia.md) en rutina de operación.
+
+## 2026-12-08 (pre-mercado)
+- Fill detectado 12/7: venta core SPYM 810 @85.19 (Apertura, régimen bajista; ~-$1.2k vs compra 12/1 @86.70 — segundo ciclo de churn del core al filo de la SMA200). KO stop GTC subido a 88.50.
+- Equity $92,444 (-0.08%), efectivo $73,953. ABBV 0.0%, CVX -0.7%, JNJ -3.0% (262.78 pre-mkt tras business review), KO +1.1%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
+- SPY -1.9% bajo SMA200: BAJISTA (G11). Nuevas semana 0 de 3. Sin órdenes en pre-mercado.

@@ -119,3 +119,8 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Sin fills desde 12/3. Equity $93,000 (+0.07%), efectivo $4,950. ABBV +0.6%, CVX -0.8%, JNJ 0.0%, KO +1.6%, SPYM core -1.2%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 87.60.
 - ALERTA régimen: SPY cerró 12/4 en 728.16, -0.58% BAJO SMA200 732.40 -> BAJISTA (G11: sin nuevas). Según estrategia el core SPYM se vende a efectivo; queda para la Apertura (pre-mercado no opera). Ojo churn (lección 11/19): margen de solo -0.6%.
 - Nuevas semana 12/7: 0 de 3. Sin órdenes en pre-mercado.
+
+## 2026-12-08 (pre-mercado)
+- Fill detectado 12/7: venta core SPYM 810 @85.19 (régimen bajista). Ciclo core 12/1->12/7: -$1.2k aprox. Para la review: fijar banda/histéresis explícita (±1% y/o 2 cierres) para entrar/salir del core.
+- KO stop GTC subido 87.60 -> 88.50. Equity $92,444 (-0.08%), efectivo $73,953 (~80%). ABBV 0.0%, CVX -0.7%, JNJ -3.0%, KO +1.1%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
+- Régimen BAJISTA (SPY -1.9% bajo SMA200): sin nuevas. Sin órdenes en pre-mercado.

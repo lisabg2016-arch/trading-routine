@@ -145,3 +145,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Earnings de las 4 ~fin ene/feb (lejos).
 - Watchlist (setups técnicos, NO operables por G11): LLY (William Blair inicia Outperform; orforglipron lanzado en China; +25.8% sobre SMA200, RSI 46 — pullback sano), MA/V (+22% sobre SMA200, RSI ~53, planos 5d), COST (Raymond James target 1,050->1,200; pero earnings ~mediados dic -> G15 probable bloqueo), PG (RSI 66, extendida +9% sobre SMA50).
 - Ideas: NINGUNA operable — G11 régimen bajista. Si SPY recupera SMA200 con margen >1% en 2 cierres, re-evaluar LLY/MA/V (re-checar RECOM/target/earnings en vivo).
+
+## 2026-12-08 (pre-mercado)
+- Contexto: lunes 12/7 otra caída: SPY 721.09 (-1.0%) -1.9% bajo SMA200 734.8 y -4.2% bajo SMA50; QQQ 644.13 (-1.6%) -6.0% bajo SMA200. NVDA -5.7% en el día (-14% en 5d, -35% bajo SMA200), AVGO -2.1%. Régimen BAJISTA, ahora con margen >1% (venta del core 12/7 queda confirmada a posteriori).
+- Noticias posiciones:
+  - JNJ — Enterprise Business Review hoy (12/8): proyecta crecimiento operativo de ventas de doble dígito para 2029 y da guía 2027 (cifras no confirmadas). Pre-mercado Alpaca ~262.78 vs cierre 267.88 (~-1.9%) -> posible reacción negativa a la guía 2027. Posición -3.0%; stop GTC 249.50 (~5% abajo) protege. Vigilar en Apertura/Mediodía; RSI14 35, ~en SMA50.
+  - ABBV — Ph3 positivo AQUIPTA (atogepant) en migraña menstrual (12/8); acuerdo global con Halozyme (12/7). Positivo. 289.5, sobre SMA50.
+  - KO — RBC y Morgan Stanley suben target (12/7-12/8). Positivo. 96.36.
+  - CVX — Wirth asume presidencia del National Petroleum Council (neutral). 211.94 bajo SMA50; stop 205 (-3.3%).
+  - Earnings de las 4 ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): LLY — Ph3 retatrutide TRIUMPH-5 positivo, sube dividendo y amplía recompra, William Blair Outperform (12/7); +25.7% sobre SMA200, RSI 49. MA/V +22% sobre SMA200, RSI ~55, firmes en día bajista. PG +9% sobre SMA50 (extendida). JPM/UNH/AXP/GOOGL/AVGO/NVDA bajo SMA200 (evitar).
+- Ideas: NINGUNA operable — G11. Candidatas si el régimen vuelve a alcista con margen (>1% en 2 cierres): LLY, MA, V (re-checar RECOM/target/earnings en vivo).
