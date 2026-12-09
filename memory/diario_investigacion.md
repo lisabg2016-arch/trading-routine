@@ -145,3 +145,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Earnings de las 4 ~fin ene/feb (lejos).
 - Watchlist (setups técnicos, NO operables por G11): LLY (William Blair inicia Outperform; orforglipron lanzado en China; +25.8% sobre SMA200, RSI 46 — pullback sano), MA/V (+22% sobre SMA200, RSI ~53, planos 5d), COST (Raymond James target 1,050->1,200; pero earnings ~mediados dic -> G15 probable bloqueo), PG (RSI 66, extendida +9% sobre SMA50).
 - Ideas: NINGUNA operable — G11 régimen bajista. Si SPY recupera SMA200 con margen >1% en 2 cierres, re-evaluar LLY/MA/V (re-checar RECOM/target/earnings en vivo).
+
+## 2026-12-09 (pre-mercado)
+- Contexto: SPY 724.57 (cierre IEX 12/8, +0.5%) -1.4% bajo SMA200 735.0 y bajo SMA50 752.1 -> BAJISTA, ahora con margen >1% (ya no "al filo"). QQQ 649.90 -5.2% bajo SMA200. Semis muy débiles: NVDA -17% en 5d (-35% bajo SMA200), AVGO -9% 5d, LRCX -9%, AMD -10%. MSFT rebotó +4% el 12/8. Financieras flojas (JPM RSI 32, BAC RSI 30, -14.5% bajo SMA200).
+- Noticias posiciones (Alpaca news, desde 12/7):
+  - ABBV — positivo: Ph3 AQUIPTA migraña menstrual positivo, RINVOQ 5 años artritis psoriásica, colaboración global con Halozyme. 290.80 sobre SMA50 284.7.
+  - JNJ — Enterprise Business Review 12/8 con outlook de crecimiento a largo plazo (posible contexto del recorte de guía EPS 2026 del 12/1; detalle no confirmado). 267.66 en SMA50 267.6, RSI 38.
+  - KO — RBC y Morgan Stanley actualizan target (12/7-12/8); inversión $126M en África oriental. 97.03, +3.2% en 5d.
+  - CVX — CEO habla de shale y posible enfriamiento en data centers; contratos SLB en Venezuela. 212.40 bajo SMA50 216.2; stop 205 a -3.5%.
+  - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): LLY — Ph3 retatrutide TRIUMPH-5 positivo, sube dividendo y recompra, William Blair Outperform; 1423 (+25% sobre SMA200, RSI 51). MA/V +23% sobre SMA200 pero RSI 66-67 (algo extendidos). COST ventas Q1 fiscal / earnings ~mediados dic (G15 probable bloqueo). PG RSI 67 extendida.
+- Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY/MA/V si SPY cierra >1% sobre SMA200 dos sesiones.
