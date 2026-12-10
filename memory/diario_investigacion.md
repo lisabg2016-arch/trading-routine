@@ -156,3 +156,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): LLY — Ph3 retatrutide TRIUMPH-5 positivo, sube dividendo y recompra, William Blair Outperform; 1423 (+25% sobre SMA200, RSI 51). MA/V +23% sobre SMA200 pero RSI 66-67 (algo extendidos). COST ventas Q1 fiscal / earnings ~mediados dic (G15 probable bloqueo). PG RSI 67 extendida.
 - Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY/MA/V si SPY cierra >1% sobre SMA200 dos sesiones.
+
+## 2026-12-10 (pre-mercado)
+- Contexto: SPY 724.61 (cierre IEX 12/9, plano) -1.1% bajo SMA200 733.0 y -3.6% bajo SMA50 -> BAJISTA (2ª sesión con margen >1%). QQQ 653.61 (+0.6%) -4.6% bajo SMA200. MSFT -4.0% el 12/9 (RSI 31, -10.8% bajo SMA50; sin noticia negativa clara en Alpaca news). NVDA rebote +2.4% pero -12.5% en 5d y -34% bajo SMA200; 12/8 DOJ acusa a 3 por desviar tecnología NVIDIA a China (G17). AVGO -13.6% bajo SMA200.
+- Noticias posiciones (Alpaca news, desde 12/9):
+  - JNJ — Goldman sube target 282->300; Bernstein ajusta target; participará en JPM Healthcare Conf (ene). Positivo. 266.77 en SMA50 (266.5), RSI 44. Stop 249.50 a -6.5%.
+  - KO — HSBC target 108; Howard Buffett vuelve al consejo; nuevo EVP. Neutral/positivo. 96.08 (-1.0%).
+  - ABBV — rutina (premios Allergan). 291.50, +19% sobre SMA200.
+  - CVX — 2ª campaña sísmica offshore Uruguay (rutina). 212.30 bajo SMA50 215; stop 205 a -3.4%.
+  - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): LLY 1407.54 (+24% sobre SMA200, RSI 55, analistas ajustan targets 12/9) — sigue siendo el mejor setup técnico; MA (DB mantiene Buy y sube target 12/10) y V +23-24% sobre SMA200 pero RSI 68-69 (extendidos); PG RSI 71 extendida; COST earnings ~mediados dic (G15).
+- Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY/MA/V si SPY cierra >1% sobre SMA200 (≈740+) dos sesiones.

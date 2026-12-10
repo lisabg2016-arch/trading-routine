@@ -125,3 +125,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - KO stop GTC subido 87.60 -> 88.50 (detectado; trailing, solo sube).
 - Equity $92,643 (+0.06%), efectivo $73,953. ABBV +0.8%, CVX -0.7%, JNJ -1.0%, KO +2.7%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
 - Sin órdenes en pre-mercado.
+
+## 2026-12-10 (pre-mercado)
+- Sin fills desde 12/7. Equity $92,482 (-0.05%), efectivo $73,953. ABBV +0.7%, CVX -1.5%, JNJ -1.9%, KO +1.0%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
+- Régimen BAJISTA (SPY -1.1% bajo SMA200): sin nuevas, core en efectivo. Sin órdenes en pre-mercado.
