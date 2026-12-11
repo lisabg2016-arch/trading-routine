@@ -156,3 +156,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): LLY — Ph3 retatrutide TRIUMPH-5 positivo, sube dividendo y recompra, William Blair Outperform; 1423 (+25% sobre SMA200, RSI 51). MA/V +23% sobre SMA200 pero RSI 66-67 (algo extendidos). COST ventas Q1 fiscal / earnings ~mediados dic (G15 probable bloqueo). PG RSI 67 extendida.
 - Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY/MA/V si SPY cierra >1% sobre SMA200 dos sesiones.
+
+## 2026-12-11 (pre-mercado)
+- Contexto: 12/10 fuerte caída: SPY 703.47 (-2.9%, -4.8% en 5d) -4.0% bajo SMA200 y -6.2% bajo SMA50; QQQ 632.21 (-3.3%) -7.7% bajo SMA200. Venta amplia liderada por IA/semis (NVDA -5.6%, AMD -7.0%, LRCX -7.2%, CAT -7.8%); NVDA arrastra desde 12/7 (no presentó 10-Q a tiempo, debilidades materiales de control interno). BAJISTA y profundizándose: mejor no tener el core.
+- Noticias posiciones (Alpaca news, desde 12/9):
+  - CVX — compra la participación de Lukoil en West Qurna 2 (Irak) (12/11). Neutral/positivo a largo plazo. PERO cotiza en pre-mercado 204.75 (cierre 12/10 210.06), bajo su stop GTC 205 -> probable salida por stop en la apertura (~-4.7%). Correcto dejar que el stop actúe (G12).
+  - JNJ — -3.6% el 12/10 a 257.26 (-3.4% bajo SMA50), aunque recibió aprobación FDA para tratamientos de cáncer de sangre (12/10) y Goldman sube target 282->300 (12/9). Caída por arrastre del mercado, no por noticia propia. Stop 249.50 a ~-3%.
+  - ABBV — sociedad con Latent Labs (IA), datos de ubrogepant. 292.98, +2.6% en 5d, sobre SMA50. Sana.
+  - KO — HSBC target 108 (12/9); Howard Buffett vuelve al consejo; Putin acepta el pedido de Trump sobre los activos de Coca-Cola en Rusia. 95.16, sobre SMA50.
+  - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): defensivos aguantan (ABBV, KO, PG, WMT, COST); V/MA/RTX RSI ~71-74 (extendidas). LLY 1369 (-2.7%) sigue +20% sobre SMA200.
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -4% bajo SMA200). Hoy es viernes: Revisión Semanal (fijar la banda ±1% para el core y revisar los puntos pendientes del 12/3).
