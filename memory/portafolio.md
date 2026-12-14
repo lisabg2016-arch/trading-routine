@@ -3,14 +3,14 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-11 pre-mercado (viernes). Equity $92,231 (-0.07% vs last_equity $92,299; -7.8% desde ~$100k inicial), efectivo $73,953 (~80%; ~20% invertido).
+- Fecha/hora: 2026-12-14 pre-mercado (lunes). Equity $92,019 (-0.03% vs last_equity $92,045; -8.0% desde ~$100k inicial), efectivo $78,383 (~85%; ~15% invertido).
 - Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE.
-- Core: VENDIDO 12/7 (SPYM 810 @85.19). En efectivo (régimen bajista).
-- Libro activo (4): ABBV 16 @289.29 (+1.8%), CVX 22 @214.79 (-4.7% con precio pre-mercado 204.75; cierre 12/10 210.06), JNJ 17 @270.96 (-4.6%), KO 49 @94.89 (+0.4%).
-- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
-- ALERTA: CVX cotiza en pre-mercado (204.75) bajo su stop 205 -> el stop GTC probablemente se dispare en la apertura (~-4.7%).
-- Nuevas semana del 12/7: 0 de 3. Régimen BAJISTA (G11) -> no abrir nuevas.
-- Régimen: SPY 703.47 (cierre IEX 12/10, -2.9%) -4.0% bajo SMA200 y -6.2% bajo SMA50; QQQ 632.21 (-3.3%) -7.7% bajo SMA200. BAJISTA, profundizándose.
+- Core: en efectivo desde 12/7 (régimen bajista).
+- CVX SALIÓ por stop GTC 12/11 14:31 UTC: 22 @201.40 (entrada 214.79; -6.2%, ~-$295). Gap bajo el stop 205 (slippage ~$3.6/acc).
+- Libro activo (3): ABBV 16 @289.29 (+0.7%), JNJ 17 @270.96 (-5.7%), KO 49 @94.89 (-0.3%). Precios cierre 12/11.
+- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, JNJ 249.50, KO 88.50.
+- Nuevas semana del 12/14: 0 de 3. Régimen BAJISTA (G11) -> no abrir nuevas.
+- Régimen: SPY 705.35 (cierre IEX 12/11) -3.8% bajo SMA200 y -5.8% bajo SMA50; QQQ 640.19 -6.6% bajo SMA200. BAJISTA.
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.

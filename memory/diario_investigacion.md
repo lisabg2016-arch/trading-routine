@@ -167,3 +167,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Sin noticia negativa grave. Earnings de las 4 ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): defensivos aguantan (ABBV, KO, PG, WMT, COST); V/MA/RTX RSI ~71-74 (extendidas). LLY 1369 (-2.7%) sigue +20% sobre SMA200.
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -4% bajo SMA200). Hoy es viernes: Revisión Semanal (fijar la banda ±1% para el core y revisar los puntos pendientes del 12/3).
+
+## 2026-12-14 (pre-mercado)
+- Contexto: SPY 705.35 (cierre IEX 12/11, +0.3%; -3.1% en 5d) -3.8% bajo SMA200 y -5.8% bajo SMA50; QQQ 640.19 (+1.3%) -6.6% bajo SMA200. BAJISTA. Sin cotización pre-mercado IEX aún (7am ET). 12/11: energía cayó fuerte (CVX -5.5%, XOM -5.3%, COP -5.1%; causa no confirmada); AVGO +8.6% (rebote post-earnings); NVDA presentó 10-Q tardío con debilidades de control + demandas colectivas (G17, evitar).
+- Noticias posiciones (Alpaca news, desde 12/11):
+  - ABBV — positivo: Ph3 epcoritamab+lenalidomida en linfoma cumple objetivo primario; BofA sube target 319->328; datos ISB 2001 mieloma. 290.69 sobre SMA50.
+  - JNJ — positivos (ASH): Ph3 mieloma múltiple combinación positivo, PERSEUS largo plazo, Ph2 ramantamig y bleximenib, IMAAVY. Pero precio 258.51 -3% bajo SMA50, RSI 37; stop 249.50 a ~-3.5%.
+  - KO — rutina (Coca-Cola Foundation). 94.16, ~en SMA50; stop 88.50.
+  - Sin noticia negativa grave. Earnings ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): COST downgrade Jefferies a Hold (G17). LLY FDA aprueba Foundayo (orforglipron) para diabetes T2 — positivo; 1374, +20% sobre SMA200, RSI 55 (mejor candidata cuando vuelva el régimen). MA/V RSI 70-71, RTX 84, GE 73 (extendidas).
+- Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY si SPY cierra >1% sobre SMA200 dos sesiones (banda ±1% propuesta).

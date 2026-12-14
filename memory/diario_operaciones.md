@@ -130,3 +130,8 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Sin fills desde 12/9. Equity $92,231 (-0.07% vs $92,299), efectivo $73,953. ABBV +1.8%, CVX -4.7% (pre-mercado), JNJ -4.6%, KO +0.4%. Stops GTC verificados: ABBV 267.70, CVX 205.00, JNJ 249.50, KO 88.50.
 - ALERTA: CVX en pre-mercado 204.75 < stop 205 -> probable ejecución del stop GTC en la apertura (~-$220, -4.7%).
 - Nuevas semana 12/7: 0 de 3. Sin órdenes en pre-mercado.
+
+## 2026-12-14 (pre-mercado)
+- Fill detectado: 12/11 14:31 UTC CVX salió por stop GTC 22 @201.40 (entrada 214.79; -6.2%, ~-$295). Abrió con gap bajo el stop 205 -> slippage ~1.8%. El stop funcionó según plan (G12).
+- Equity $92,019 (-0.03%), efectivo $78,383. ABBV +0.7%, JNJ -5.7%, KO -0.3%. Stops GTC verificados: ABBV 267.70, JNJ 249.50 (a ~-3.5% del precio), KO 88.50.
+- Nuevas semana 12/14: 0 de 3. Régimen BAJISTA. Sin órdenes en pre-mercado.
