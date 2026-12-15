@@ -177,3 +177,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Sin noticia negativa grave. Earnings ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): COST downgrade Jefferies a Hold (G17). LLY FDA aprueba Foundayo (orforglipron) para diabetes T2 — positivo; 1374, +20% sobre SMA200, RSI 55 (mejor candidata cuando vuelva el régimen). MA/V RSI 70-71, RTX 84, GE 73 (extendidas).
 - Ideas: NINGUNA operable — G11 régimen bajista. Re-evaluar core y LLY si SPY cierra >1% sobre SMA200 dos sesiones (banda ±1% propuesta).
+
+## 2026-12-15 (pre-mercado)
+- Contexto: 12/14 otra sesión roja: SPY 697.40 (cierre IEX, -1.1%; -3.3% en 5d) -4.9% bajo SMA200 y -6.7% bajo SMA50, RSI 35; QQQ 631.77 (-1.3%) -7.8% bajo SMA200. BAJISTA y profundizándose. Debilidad amplia: MSFT -2.6% (RSI 26), JPM -2.9% (RSI 25), BAC RSI 20, NVDA -3.0% (RSI 19, -38% bajo SMA200), LRCX -4.2%, AMD -2.8%. Energía sigue floja (XOM/CVX/COP -7% en 5d).
+- Noticias posiciones (Alpaca news, desde 12/14):
+  - JNJ — NEGATIVO: JNJ y BMS reportan FALLO de Fase 3 de milvexian (12/14; activo de pipeline relevante). También cambios en el liderazgo ejecutivo (12/14) y Fase 1 JNJ-9968 (12/15). Precio 259.56 (+0.4% el 12/14, absorbió la noticia), -2.6% bajo SMA50, RSI 39; -4.2% vs entrada 270.96; stop GTC 249.50 a ~-3.9%. Tesis debilitada (recorte de guía EPS 2026 el 12/1 + fallo milvexian) -> la Apertura debe evaluar salir por G12 vs dejar actuar el stop.
+  - ABBV — positivo: Fase 3 RINVOQ en hidradenitis supurativa positiva; BofA target 328. 286.55 ~en SMA50.
+  - KO — rutina (Coca-Cola Foundation). 93.42 ~en SMA50, RSI 41; stop 88.50.
+  - Earnings de las 3 ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): LLY 1362.77 (+19% sobre SMA200, RSI 49; Wells Fargo ajusta target) sigue siendo la mejor candidata para cuando vuelva el régimen. MA (UBS target 800) y V +19-20% sobre SMA200, RSI 63-67. PG +15% sobre SMA200, RSI 60. RTX RSI 76 (extendida).
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -4.9% bajo SMA200).
