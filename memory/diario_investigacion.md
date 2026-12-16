@@ -187,3 +187,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Earnings de las 3 ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): LLY 1362.77 (+19% sobre SMA200, RSI 49; Wells Fargo ajusta target) sigue siendo la mejor candidata para cuando vuelva el régimen. MA (UBS target 800) y V +19-20% sobre SMA200, RSI 63-67. PG +15% sobre SMA200, RSI 60. RTX RSI 76 (extendida).
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -4.9% bajo SMA200).
+
+## 2026-12-16 (pre-mercado)
+- Contexto: 12/15 otra sesión roja: SPY 688.52 (cierre IEX, -1.3%; -5.0% en 5d) -6.1% bajo SMA200 y -7.7% bajo SMA50, RSI 32; QQQ 626.38 (-0.9%) -8.6% bajo SMA200. BAJISTA y profundizándose (4ª semana). Venta amplia que ya alcanza defensivos: WMT RSI 15 (-1.8%), COST RSI 25, ABBV -2.1% (RSI 24), JNJ -1.5% (RSI 24), AXP -3.5%, XOM -3.0%, HON -3.1%. Sobrevendidos extremos: BAC RSI 14, NVDA RSI 20 (-40% bajo SMA200), JPM 22, MSFT 23. Solo AVGO (+12% en 5d) y AMD aguantan.
+- Noticias posiciones (Alpaca news, desde 12/15):
+  - JNJ — Morgan Stanley sube target 292->310 (12/15, positivo). Phase 1 JNJ-9968. Pero precio 255.77 (-1.5%) -4.1% bajo SMA50, -5.6% vs entrada; stop GTC 249.50 a ~-2.5%. Tesis debilitada (guía EPS recortada 12/1 + fallo Ph3 milvexian 12/14); la Apertura de ayer la mantuvo -> el stop decide.
+  - ABBV — rutina (campaña BOTOX Cosmetic, actualizaciones de targets de analistas). 280.48 (-2.1%) bajo SMA50 (-2.3%), sigue +14% sobre SMA200; stop 267.70 a ~-4.6%.
+  - KO — asigna su negocio de medios de Norteamérica a Omnicom (rutina). 93.36 ~en SMA50, RSI 31; stop 88.50 a ~-5.2%.
+  - Sin noticia negativa grave. Earnings ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): LLY 1347 (+18% sobre SMA200, RSI 36; Morgan Stanley target 1596->1795; Zepbound/Foundayo vía Hims & Hers; demanda 340B de Tampa General — negativo menor, G17 a vigilar). MA/V +16-17% sobre SMA200 RSI ~46-50; PG +15% RSI 47 (mejor aguante defensivo).
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -6.1% bajo SMA200). Re-evaluar core y LLY/PG/MA/V solo si SPY recupera SMA200 con margen >1% dos cierres.

@@ -140,3 +140,8 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Sin fills desde 12/14. Equity $92,041 (+0.09% vs last_equity $91,959), efectivo $78,383. ABBV 0.0%, JNJ -3.5%, KO -1.4% (precios Alpaca). Stops GTC verificados: ABBV 267.70, JNJ 249.50, KO 88.50.
 - ALERTA JNJ: fallo Fase 3 milvexian (12/14) -> tesis debilitada; evaluar salida en la Apertura (G12).
 - Nuevas semana 12/14: 0 de 3. Régimen BAJISTA. Sin órdenes en pre-mercado.
+
+## 2026-12-16 (pre-mercado)
+- Sin fills desde 12/11 (JNJ no se vendió en la Apertura 12/15). Equity $91,735 (-0.06% vs last_equity $91,791), efectivo $78,383. ABBV -3.0%, JNJ -5.6%, KO -1.6% (precios Alpaca). Stops GTC verificados: ABBV 267.70, JNJ 249.50, KO 88.50.
+- JNJ a ~-2.5% de su stop; si sigue la venta amplia, probable salida por stop (~-7.9%, ~-$365).
+- Nuevas semana 12/14: 0 de 3. Régimen BAJISTA. Sin órdenes en pre-mercado.
