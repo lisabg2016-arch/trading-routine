@@ -187,3 +187,12 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - Earnings de las 3 ~fin ene/feb (lejos).
 - Watchlist (NO operable por G11): LLY 1362.77 (+19% sobre SMA200, RSI 49; Wells Fargo ajusta target) sigue siendo la mejor candidata para cuando vuelva el régimen. MA (UBS target 800) y V +19-20% sobre SMA200, RSI 63-67. PG +15% sobre SMA200, RSI 60. RTX RSI 76 (extendida).
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -4.9% bajo SMA200).
+
+## 2026-12-17 (pre-mercado)
+- Contexto: 12/16 rebote: SPY 696.11 (+1.1%; -3.9% en 5d) -5.1% bajo SMA200 733.4 y -6.5% bajo SMA50, RSI 39; QQQ 639.02 (+2.0%) -6.8% bajo SMA200. BAJISTA. Sin cotización pre-mercado IEX aún. Debilidad amplia en 5d: XOM -10%, COST -6.3%, LLY -5.8%, WMT -5.2% (RSI 14), MA/V ~-5%.
+- Noticias posiciones (Alpaca news, desde 12/15):
+  - JNJ — Morgan Stanley sube target 292->310 (12/15, positivo); confirma earnings Q4 el mar 2027-01-26 (lejos). Precio 253.48 (-0.9%), RSI 24, -4.9% bajo SMA50, solo +1.2% sobre SMA200; stop 249.50 a ~1.4%. Tesis debilitada (guía EPS 12/1 + fallo milvexian 12/14); el stop decide.
+  - ABBV — Ph1 SIM0500 (ASH), campaña BOTOX, actualizaciones de analistas (rutina). 284.48 (+1.4%), -1% bajo SMA50, RSI 36; stop 267.70.
+  - KO — propone transición de derechos de embotellado con Coca-Cola Europacific (12/17, neutral/estructural); Citi ajusta target (dirección no confirmada); asigna medios NA a Omnicom. 93.10, RSI 30; stop 88.50.
+- Watchlist (NO operable por G11): LLY — Morgan Stanley target 1,596->1,795 (12/15); confusión regulatoria UE: anunció aprobación de Foundayo y luego RETRACTÓ el anuncio (12/16) -> negativo/ruido (G17); demanda 340B Tampa General. 1326 (-1.6%), +15.7% sobre SMA200. PG la más estable (+4% sobre SMA50, RSI 48). V/MA ya no extendidas (RSI 39-45).
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -5.1% bajo SMA200).

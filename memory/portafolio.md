@@ -3,14 +3,14 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-15 pre-mercado (martes). Equity $92,041 (+0.09% vs last_equity $91,959; -8.0% desde ~$100k inicial), efectivo $78,383 (~85%; ~15% invertido).
+- Fecha/hora: 2026-12-17 pre-mercado (jueves). Equity $91,764 (-0.05% vs last_equity $91,809; -8.2% desde ~$100k inicial), efectivo $78,383 (~85%; ~15% invertido).
 - Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE.
 - Core: en efectivo desde 12/7 (régimen bajista).
-- Libro activo (3): ABBV 16 @289.29 (0.0%), JNJ 17 @270.96 (-3.5%), KO 49 @94.89 (-1.4%).
-- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, JNJ 249.50, KO 88.50.
-- ALERTA: JNJ fallo Fase 3 milvexian (12/14) -> evaluar salida en Apertura (G12).
+- Libro activo (3): ABBV 16 @289.29 (-1.6%), JNJ 17 @270.96 (-6.6%), KO 49 @94.89 (-2.7%).
+- Órdenes abiertas (todas GTC, verificadas): stop ABBV 267.70, JNJ 249.50 (a ~1.4% del precio 253.48), KO 88.50.
+- Sin fills desde 12/15 (JNJ no se vendió tras el fallo de milvexian; lo gobierna el stop).
 - Nuevas semana del 12/14: 0 de 3. Régimen BAJISTA (G11) -> no abrir nuevas.
-- Régimen: SPY 697.40 (cierre IEX 12/14) -4.9% bajo SMA200 y -6.7% bajo SMA50; QQQ 631.77 -7.8% bajo SMA200. BAJISTA.
+- Régimen: SPY 696.11 (cierre IEX 12/16, +1.1%) -5.1% bajo SMA200 733.4 y -6.5% bajo SMA50; QQQ 639.02 (+2.0%) -6.8% bajo SMA200. BAJISTA.
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.
