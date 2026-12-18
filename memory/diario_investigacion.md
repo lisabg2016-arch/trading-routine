@@ -196,3 +196,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - KO — propone transición de derechos de embotellado con Coca-Cola Europacific (12/17, neutral/estructural); Citi ajusta target (dirección no confirmada); asigna medios NA a Omnicom. 93.10, RSI 30; stop 88.50.
 - Watchlist (NO operable por G11): LLY — Morgan Stanley target 1,596->1,795 (12/15); confusión regulatoria UE: anunció aprobación de Foundayo y luego RETRACTÓ el anuncio (12/16) -> negativo/ruido (G17); demanda 340B Tampa General. 1326 (-1.6%), +15.7% sobre SMA200. PG la más estable (+4% sobre SMA50, RSI 48). V/MA ya no extendidas (RSI 39-45).
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -5.1% bajo SMA200).
+
+## 2026-12-18 (pre-mercado)
+- Contexto: 12/17 rally fuerte: SPY 716.73 (+3.3%; +2.2% en 5d) -2.0% bajo SMA200 y -3.2% bajo SMA50, RSI 45; QQQ 667.54 (+4.5%) -2.7% bajo SMA200. Liderado por semis/tech: NVDA +12.0%, AMD +11.7%, AVGO +8.2% (RSI 75, +16.5% sobre SMA50, extendida), LRCX +7.9%, GOOGL +5.3%, MSFT +4.2%, CAT +4.6%. Causa no confirmada. Sigue BAJISTA (G11). Hoy viernes 12/18 (vencimiento trimestral de opciones: posible volatilidad). Sin cotización pre-mercado IEX aún.
+- Noticias posiciones (Alpaca news, desde 12/17):
+  - ABBV — se une al estudio Bio-Hermes-002 (Alzheimer); datos Ph1 SIM0500 (ASH). Rutina/positivo. 284.91, -1% bajo SMA50, RSI 40; stop 267.70 (~-6%).
+  - KO — BTIG inicia cobertura (rating no confirmado); transición embotellado con CCEP (neutral). 92.81, RSI 30, -1.6% bajo SMA50; stop 88.50 (~-4.6%).
+  - JNJ (ya vendida) — retraso de Fase 3 en cáncer de cabeza y cuello (12/18): confirma que la salida fue razonable.
+  - Sin noticia negativa grave en posiciones. Earnings ~fin ene/feb (lejos).
+- Watchlist (NO operable por G11): PG — Piper Sandler upgrade a Overweight (12/17), +14.7% sobre SMA200, +3.4% sobre SMA50, RSI 47: candidata #1 si vuelve el régimen. LLY 1325.65 (amplía PeptiDream, +15.5% sobre SMA200, RSI 35; arrastra ruido regulatorio UE del 12/16). V/MA sanas sobre SMA200 (RSI 36-44). AVGO/AMD: rebote vertical (evitar perseguir). WMT RSI 12, COST RSI 23 (debilidad defensiva).
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -2.0% bajo SMA200). Si SPY cierra >1% sobre SMA200 (≈739) dos sesiones -> re-evaluar core SPLG y PG/LLY.

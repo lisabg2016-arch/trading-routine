@@ -145,3 +145,8 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Sin fills desde 12/15. Equity $91,764 (-0.05% vs last_equity $91,809), efectivo $78,383. ABBV -1.6%, JNJ -6.6%, KO -2.7% (precios Alpaca). Stops GTC verificados: ABBV 267.70, JNJ 249.50, KO 88.50.
 - JNJ a ~1.4% de su stop (253.48 vs 249.50), RSI 24 -> probable salida por stop si sigue cediendo (~-$366). Earnings JNJ 2027-01-26 (lejos).
 - Nuevas semana 12/14: 0 de 3. Régimen BAJISTA. Sin órdenes en pre-mercado.
+
+## 2026-12-18 (pre-mercado)
+- Fill detectado: 12/17 16:01 UTC JNJ vendida 17 @250.78 con orden MARKET (entrada 270.96; -7.4%, ~-$343). Salida discrecional por tesis rota (G12: guía EPS 12/1 + fallo milvexian 12/14), a ~0.5% del stop 249.50. Stop GTC de JNJ ya no figura (correcto).
+- Equity $91,777 (+0.03% vs last_equity $91,751), efectivo $82,646. ABBV -1.3%, KO -1.9%. Stops GTC verificados: ABBV 267.70, KO 88.50.
+- Nuevas semana 12/14: 0 de 3. Régimen BAJISTA. Sin órdenes en pre-mercado. Hoy viernes: Revisión Semanal (cuantificar JNJ y CVX; banda ±1% core).
