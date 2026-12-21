@@ -196,3 +196,11 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - KO — propone transición de derechos de embotellado con Coca-Cola Europacific (12/17, neutral/estructural); Citi ajusta target (dirección no confirmada); asigna medios NA a Omnicom. 93.10, RSI 30; stop 88.50.
 - Watchlist (NO operable por G11): LLY — Morgan Stanley target 1,596->1,795 (12/15); confusión regulatoria UE: anunció aprobación de Foundayo y luego RETRACTÓ el anuncio (12/16) -> negativo/ruido (G17); demanda 340B Tampa General. 1326 (-1.6%), +15.7% sobre SMA200. PG la más estable (+4% sobre SMA50, RSI 48). V/MA ya no extendidas (RSI 39-45).
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -5.1% bajo SMA200).
+
+## 2026-12-21 (pre-mercado)
+- Contexto: rally fuerte 12/17-12/18: SPY 727.31 (+3.3% y +1.5%; +3.4% en 5d) solo -0.6% bajo SMA200 731.5, -1.7% bajo SMA50, RSI 49; QQQ 677.80 (+5.9% en 5d) -1.2% bajo SMA200. Sigue BAJISTA, al borde. Con la banda ±1% propuesta, recomprar core solo si SPY cierra >~739 (≈+1% sobre SMA200) dos sesiones — evitar tercer churn. Semis rebotan (AMD +22% 5d por posible relajación de restricciones de exportación a China; AVGO +11.6%, RSI 73, UBS top pick 2027).
+- Noticias posiciones (Alpaca news, desde 12/17):
+  - ABBV — rutina (estudio Alzheimer Bio-Hermes-002; Ph1 SIM0500). 285.13, -1% bajo SMA50, RSI 41; stop 267.70.
+  - KO — BofA sube target (12/18), BTIG inicia cobertura; transición embotellado CCEP (neutral). 93.39, RSI 39; stop 88.50.
+- Watchlist (NO operable por G11): PG la mejor candidata si cambia el régimen — Piper Sandler upgrade a Overweight (12/17), BofA target 205 (12/18); 174.31, +4.5% sobre SMA50, +16% sobre SMA200, RSI 54 (anunció fecha de webcast Q2 — CONFIRMAR fecha de earnings, G15, típicamente ~fin de enero). MA: "objetivo de ola global de ciberataques" (12/19) -> G17, evitar. LLY: Truist sube target, lanzamiento Foundayo en Europa (12/18) pero RSI 33, -2.5% bajo SMA50. V +19.5% sobre SMA200, RSI 49.
+- Ideas: NINGUNA operable — G11 régimen bajista (SPY -0.6% bajo SMA200). Si el régimen cambia: PG (tras verificar RECOM/target/earnings en vivo).
