@@ -196,3 +196,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - KO — propone transición de derechos de embotellado con Coca-Cola Europacific (12/17, neutral/estructural); Citi ajusta target (dirección no confirmada); asigna medios NA a Omnicom. 93.10, RSI 30; stop 88.50.
 - Watchlist (NO operable por G11): LLY — Morgan Stanley target 1,596->1,795 (12/15); confusión regulatoria UE: anunció aprobación de Foundayo y luego RETRACTÓ el anuncio (12/16) -> negativo/ruido (G17); demanda 340B Tampa General. 1326 (-1.6%), +15.7% sobre SMA200. PG la más estable (+4% sobre SMA50, RSI 48). V/MA ya no extendidas (RSI 39-45).
 - Ideas: NINGUNA operable — G11 régimen bajista (SPY -5.1% bajo SMA200).
+
+## 2026-12-22 (pre-mercado)
+- Contexto: rebote fuerte: SPY 731.48 (cierre SIP 12/21, +0.6%; ~+5% en 5d) a solo -0.64% de su SMA200 (736.18 sin ajustar; ajustada por dividendos 731.88, -0.05%) y -1% bajo SMA50; QQQ 677.99, -1.4% bajo SMA200. BAJISTA pero AL FILO: puede cruzar hoy. Sin barras pre-mercado IEX; futuros no confirmables por web.
+- OJO metodología: el resultado cambia según se ajuste o no por dividendos. Las lecturas anteriores usaban precios sin ajustar; mantener ese criterio (cruce ~736.2).
+- Riesgo churn: el core ya hizo 2 ciclos perdedores al filo de la SMA200 (11/19 y 12/1-12/7). La banda ±1% está propuesta, pero NO está en estrategia.md: requiere decisión humana.
+- Semis: el Congreso aprobó (12/21) controles de exportación de chips a China, pendiente de firma de Trump. Alpaca news: LRCX ~-4.7% en pre-mercado, AMD también baja. G17: evitar NVDA/AMD/LRCX/AVGO.
+- Noticias posiciones (Alpaca news, desde 12/17): ABBV — licencia exclusiva con Raynovent (obesidad), neutral/positiva; 287.30, ~en SMA50, RSI 50. KO — BofA sube target 100->107 (Buy), BTIG inicia en neutral; 92.78, -1.8% bajo SMA50, RSI 41. Sin noticia negativa grave.
+- Otras (G17): GE rediseña el GE9X tras fallo de prueba; AXP recorte de target (Truist); MSFT/GOOGL investigación antitrust en Italia. UNH reporta 2027-01-15 pre-apertura.
+- Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+3.5% sobre SMA50, RSI 55), V (+3.6%, RSI 58), LLY (retroceso, -2.9% bajo SMA50, RSI 38). RECOM/target/earnings NO verificados hoy.
+- Calendario: 12/24 cierra 13:00 ET; 12/25 cerrado.
