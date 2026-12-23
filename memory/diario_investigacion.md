@@ -206,3 +206,12 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - Otras (G17): GE rediseña el GE9X tras fallo de prueba; AXP recorte de target (Truist); MSFT/GOOGL investigación antitrust en Italia. UNH reporta 2027-01-15 pre-apertura.
 - Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+3.5% sobre SMA50, RSI 55), V (+3.6%, RSI 58), LLY (retroceso, -2.9% bajo SMA50, RSI 38). RECOM/target/earnings NO verificados hoy.
 - Calendario: 12/24 cierra 13:00 ET; 12/25 cerrado.
+
+## 2026-12-23 (pre-mercado)
+- Contexto: SPY 728.70 (cierre SIP 12/22, -0.4%; +5.8% en 5d) -1.05% bajo SMA200 736.43 sin ajustar (ajustada por dividendos 732.17, -0.47%) y -1.5% bajo SMA50, RSI 52; QQQ 669.19 (-1.3%), -2.7% bajo SMA200. BAJISTA: no cruzó. Futuros mixtos y casi planos (web, lecturas dispares). Hoy sale la inflación PCE: puede mover el régimen; cruce a vigilar ~736.4.
+- Semis: caída el 12/22 tras los controles de exportación a China: LRCX -5.8% (Mizuho target 360->275), AMD -5.8%, NVDA -4.6% (S&P baja rating de crédito a AA-, perspectiva negativa), AVGO -2.7% (Wells Fargo top pick 2027). G17: evitar.
+- Noticias posiciones (Alpaca news, solo titulares, desde 12/22): ABBV — reenvía a la FDA la solicitud de su inyectable antiarrugas de acción rápida (neutral/positiva); 288.17, ~en SMA50, RSI 51. KO — convenio Teamsters ratificado en Abarta; DOLE ordena volver al trabajo a huelguistas (neutral/positiva); 93.28, -1.7% bajo SMA50, RSI 43. Sin noticia negativa grave.
+- Otras: CAT demanda colectiva (G17); COST Deutsche Bank target 1,082->1,155, Roth mantiene Sell; energía rebota (XOM/CVX/COP ~+2% el 12/22, +8-10% en 5d), aunque la web da el WTI ~-3.4%.
+- Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+3.6% sobre SMA50, RSI 57), V (+4.7%, RSI 61), LLY (-2.5% bajo SMA50, RSI 40). RECOM/target/earnings NO verificados hoy.
+- Pendiente de decisión humana: banda ±1% para el core (propuesta, no está en estrategia.md).
+- Calendario: 12/24 cierra 13:00 ET; 12/25 cerrado.
