@@ -215,3 +215,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+3.6% sobre SMA50, RSI 57), V (+4.7%, RSI 61), LLY (-2.5% bajo SMA50, RSI 40). RECOM/target/earnings NO verificados hoy.
 - Pendiente de decisión humana: banda ±1% para el core (propuesta, no está en estrategia.md).
 - Calendario: 12/24 cierra 13:00 ET; 12/25 cerrado.
+
+## 2026-12-24 (pre-mercado)
+- Contexto: SPY 734.44 (cierre SIP 12/23, +0.8%; +5.5% en 5d) -0.31% bajo SMA200 736.72 sin ajustar, pero +0.27% SOBRE la ajustada por dividendos (732.49): los dos métodos ya dan señales OPUESTAS. Criterio usado hasta ahora = sin ajustar -> BAJISTA, G11 activo. QQQ 677.26 (+1.2%), -1.6% bajo SMA200. Futuros S&P ~+0.2% (web): no bastaría para cruzar 736.7 (hace falta ~+0.3%).
+- Macro (web): PCE nov 3.8% a/a (consenso 3.7%), subyacente 3.4% (vs 3.3%; otra fuente dice en línea); mercado da ~85% a una subida de la Fed en enero.
+- Riesgo churn: 2 ciclos perdedores previos al filo de la SMA200; hoy media sesión con poca liquidez. Un cruce intradía no es un cierre sobre la SMA200.
+- Noticias posiciones (Alpaca news, solo titulares, desde 12/23): ABBV sin titulares; 290.74, +0.7% sobre SMA50, RSI 54. KO: solo la orden DOLE de volver al trabajo a huelguistas; 93.59, -1.1% bajo SMA50, RSI 46. Sin noticia negativa grave.
+- Otras: PG top pick 2027 de UBS; AVGO upgrade Erste a Buy, pero ventas de insiders; NVDA contrabando de chips/caso penal en Singapur (G17); GE downgrade (G17); MSFT sigue la investigación de la CMA (G17).
+- Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+4.2% sobre SMA50, RSI 60), V (+5.0%, RSI 63), LLY (-2.2% bajo SMA50, RSI 42). RECOM/target/earnings NO verificados hoy.
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core (propuesta, no está en estrategia.md).
+- Calendario: hoy cierra 13:00 ET (las rutinas de tarde pueden caer con el mercado cerrado); 12/25 cerrado, reabre el lunes 12/28.
