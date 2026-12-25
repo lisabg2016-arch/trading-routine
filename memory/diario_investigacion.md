@@ -225,3 +225,11 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - Ideas: NINGUNA operable (G11). A vigilar si vuelve el régimen: PG (+4.2% sobre SMA50, RSI 60), V (+5.0%, RSI 63), LLY (-2.2% bajo SMA50, RSI 42). RECOM/target/earnings NO verificados hoy.
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core (propuesta, no está en estrategia.md).
 - Calendario: hoy cierra 13:00 ET (las rutinas de tarde pueden caer con el mercado cerrado); 12/25 cerrado, reabre el lunes 12/28.
+
+## 2026-12-25 (pre-mercado; MERCADO CERRADO por Navidad, reabre lunes 12/28)
+- Contexto: SPY 740.23 (cierre SIP 12/24, media sesión, +0.8%) CRUZÓ la SMA200: +0.43% sobre 737.04 sin ajustar, +1.01% sobre 732.85 ajustada. Primer cierre arriba por el criterio usado; los dos métodos coinciden en ALCISTA. SPY RSI 57. QQQ 680.84 (+0.5%), -1.1% bajo SMA200: no confirma.
+- Consecuencia: G11 deja de bloquear. Según estrategia.md / rutina 2, la Apertura del 12/28 compraría el core (~$73k para llegar a ~90% invertido) si SPY sigue sobre la SMA200. Riesgo churn: margen de 0.43%, menor que el ~1% de la lección 11/19; los 2 ciclos previos al filo perdieron ~$1.4k y ~$1.2k.
+- Noticias posiciones (Alpaca news, solo titulares, desde 12/23): ABBV sin titulares; KO nada negativo grave. ABBV 292.62 (+1.2% sobre SMA50, RSI 57), KO 94.07 (-0.7% bajo SMA50, RSI 48).
+- Otras: NVDA — titular de que el presidente firmó la ley que restringe la exportación de chips IA a China (G17: evitar semis hasta ver reacción). Búsqueda web del 12/24/2026 no dio resultados útiles (solo de 2025).
+- A vigilar para el 12/28 (NO son candidatas validadas; RECOM/target/earnings sin verificar): LLY 1349.81 (-0.9% bajo SMA50, RSI 48), PG 176.49 (+4.7%, RSI 63), COST 1051.81 (+1.5%, RSI 51). V/MA algo extendidas (+6%, RSI 65-67).
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core (propuesta, no está en estrategia.md).

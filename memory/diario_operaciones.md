@@ -157,3 +157,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 
 ## 2026-12-24 (pre-mercado)
 - Sin órdenes. Stops GTC verificados: ABBV 267.70, KO 88.50. Régimen al filo: SPY -0.31% bajo SMA200 sin ajustar, +0.27% sobre la ajustada.
+
+## 2026-12-25 (pre-mercado; mercado cerrado por Navidad)
+- Sin fills ni órdenes. Stops GTC verificados: ABBV 267.70, KO 88.50. Nuevas semana 12/21: 0 de 3.
+- SPY cerró 12/24 +0.43% sobre SMA200 (sin ajustar): régimen ALCISTA al filo; core sigue en efectivo. Decisión del core queda para la Apertura del 12/28.

@@ -3,14 +3,14 @@
 > La rutina actualiza este archivo en cada ejecución con datos reales de Alpaca (`GET /v2/account` y `/v2/positions`).
 
 ## Última actualización
-- Fecha/hora: 2026-12-24 pre-mercado (jueves; cierre 13:00 ET). Equity $91,892 (+0.01% vs last_equity $91,884; -8.1% desde ~$100k inicial), efectivo $82,646 (~90%; ~10% invertido).
+- Fecha/hora: 2026-12-25 (viernes, MERCADO CERRADO por Navidad; reabre lunes 12/28). Equity $91,938 al cierre 12/24 (+0.06% vs 12/23; -8.1% desde ~$100k inicial), efectivo $82,646 (~90%; ~10% invertido).
 - Cuenta: PAPER (PA3BMDAXVD5J), ACTIVE.
-- Core: en efectivo desde 12/7 (régimen bajista).
-- Libro activo (2): ABBV 16 @289.29 (+0.5%), KO 49 @94.89 (-1.2%).
+- Core: en efectivo desde 12/7.
+- Libro activo (2): ABBV 16 @289.29 (+1.2%), KO 49 @94.89 (-0.9%).
 - Órdenes abiertas (GTC, verificadas): stop ABBV 267.70, KO 88.50.
 - Última salida: JNJ 12/17, 17 @~250.78 (entrada 270.96; -7.4%, ~-$343).
 - Nuevas semana del 12/21: 0 de 3.
-- Régimen AL FILO (G11; BAJISTA con el criterio usado, sin ajustar): SPY 734.44 (cierre SIP 12/23) -0.31% bajo SMA200 736.72. Con ajuste por dividendos ya está +0.27% SOBRE su SMA200 (732.49). QQQ -1.6% bajo SMA200.
+- Régimen: CRUCE A ALCISTA AL FILO. SPY 740.23 (cierre SIP 12/24) +0.43% sobre SMA200 737.04 (sin ajustar); +1.01% sobre la ajustada por dividendos (732.85). QQQ -1.1% bajo SMA200.
 
 ## 2026-10-29 (pre-mercado)
 - Contexto: SPY 772.28 vs SMA200 728 (ALCISTA), SMA50 768; QQQ 725.6 vs SMA200 679. Equity $100,443 (-0.13% vs cierre previo), efectivo $19,952.
