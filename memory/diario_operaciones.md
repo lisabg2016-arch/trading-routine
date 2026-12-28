@@ -161,3 +161,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 ## 2026-12-25 (pre-mercado; mercado cerrado por Navidad)
 - Sin fills ni órdenes. Stops GTC verificados: ABBV 267.70, KO 88.50. Nuevas semana 12/21: 0 de 3.
 - SPY cerró 12/24 +0.43% sobre SMA200 (sin ajustar): régimen ALCISTA al filo; core sigue en efectivo. Decisión del core queda para la Apertura del 12/28.
+
+## 2026-12-28 (pre-mercado)
+- Sin fills desde 12/17. Equity $92,010 (+0.08% vs last_equity $91,938), efectivo $82,646. ABBV +1.9%, KO -0.1% (precios Alpaca). Stops GTC verificados: ABBV 267.70, KO 88.50.
+- Nuevas semana 12/28: 0 de 3. Régimen AL FILO: último cierre +0.43% sobre SMA200, pre-mercado -0.17% debajo (sin ajustar). Sin órdenes en pre-mercado.

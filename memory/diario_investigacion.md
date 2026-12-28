@@ -233,3 +233,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
 - Otras: NVDA — titular de que el presidente firmó la ley que restringe la exportación de chips IA a China (G17: evitar semis hasta ver reacción). Búsqueda web del 12/24/2026 no dio resultados útiles (solo de 2025).
 - A vigilar para el 12/28 (NO son candidatas validadas; RECOM/target/earnings sin verificar): LLY 1349.81 (-0.9% bajo SMA50, RSI 48), PG 176.49 (+4.7%, RSI 63), COST 1051.81 (+1.5%, RSI 51). V/MA algo extendidas (+6%, RSI 65-67).
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core (propuesta, no está en estrategia.md).
+
+## 2026-12-28 (pre-mercado)
+- Contexto: SPY pre-mercado 735.82 (SIP, ~11:45 UTC; -0.6% vs cierre 740.23) VUELVE BAJO la SMA200 sin ajustar 737.04 (-0.17%), pero sigue +0.4% sobre la ajustada 732.85: los dos métodos vuelven a dar señales OPUESTAS. El último cierre (12/24) sí quedó arriba (+0.43%). QQQ 673.5 (-1.1% pre), ya venía -1.1% bajo SMA200.
+- Drivers (CNBC, 6:36 ET): futuros S&P ~-0.5%, Nasdaq ~-1%; ataque de EE.UU. a Cuba; la ley de controles de exportación de chips a China entra en vigor sin firma de Trump (corrige el titular del 12/25 de que la firmó); NVDA -2/-3% pre. Miércoles 12/30: minutas de la Fed (subió a 4.00-4.25% en diciembre).
+- Riesgo core: la Apertura compraría ~$73k si SPY > SMA200. Pre-mercado apunta a apertura por debajo = no comprar por el criterio sin ajustar; puede cruzar intradía. 2 ciclos previos al filo perdieron ~$1.4k y ~$1.2k.
+- Noticias posiciones (titulares Alpaca desde 12/25): ABBV sin titulares; KO solo RSC/embajadora de marca. Sin noticia negativa. Pre: ABBV 294.30 (+0.6%), KO 94.83 (+0.8%).
+- HERRAMIENTA: Finviz se pudo leer hoy con WebFetch (https://finviz.com/quote.ashx?t=XXX): da RECOM, target y titulares. No mostró la PRÓXIMA fecha de earnings (solo la última), que hay que confirmar aparte.
+- Idea informativa, CONDICIONADA a que SPY esté sobre SMA200 (si no, G11 la bloquea):
+  - LLY ~1,357 (retroceso, ~en SMA50 1362, +17% sobre SMA200, RSI 48). RECOM 1.56 (G13 ok), target 1,572 (+16%, G14 ok). Stop máx -8% ~1,248; tope 5% = 3 acciones (~$4.1k). PENDIENTE: fecha de earnings sin confirmar (último 10/29) -> G15 fallo-cerrado hasta confirmarla. Noticias: Finviz lista aprobación CE de Foundayo (12/16), pero nuestra nota del 12/17 recoge una retractación: aclarar antes (G17).
+- Descartadas: COST (RECOM 2.09, pero target 1,065 vs ~1,061 = sin margen; downgrade 12/14). Semis (G17). PG, V, MA no verificadas en Finviz hoy.
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
