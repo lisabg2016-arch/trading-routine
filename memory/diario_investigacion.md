@@ -244,3 +244,13 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - LLY ~1,357 (retroceso, ~en SMA50 1362, +17% sobre SMA200, RSI 48). RECOM 1.56 (G13 ok), target 1,572 (+16%, G14 ok). Stop máx -8% ~1,248; tope 5% = 3 acciones (~$4.1k). PENDIENTE: fecha de earnings sin confirmar (último 10/29) -> G15 fallo-cerrado hasta confirmarla. Noticias: Finviz lista aprobación CE de Foundayo (12/16), pero nuestra nota del 12/17 recoge una retractación: aclarar antes (G17).
 - Descartadas: COST (RECOM 2.09, pero target 1,065 vs ~1,061 = sin margen; downgrade 12/14). Semis (G17). PG, V, MA no verificadas en Finviz hoy.
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
+
+## 2026-12-29 (pre-mercado)
+- Contexto: SPY 738.58 (cierre SIP 12/28, -0.2%), +0.16% sobre SMA200 737.40 sin ajustar y +0.73% sobre 733.25 ajustada: segundo cierre seguido arriba, pero sin margen. Pre-mercado 737.59 (~11:45 UTC) = +0.03%, prácticamente EN la línea. RSI 57. QQQ 678.67 (-0.3%), -1.5% bajo SMA200 (sin ajustar): no confirma.
+- Macro (web): futuros S&P casi planos; sigue el tema del ataque de EE.UU. a Cuba. Mañana 12/30, minutas de la Fed.
+- Riesgo core: si SPY > SMA200 en la Apertura, la regla escrita manda comprar ~$73k de core. Margen mucho menor que el ~1% de la lección 11/19 (2 ciclos perdedores previos, ~$1.4k y ~$1.2k). El 12/28 no se compró (sin fills).
+- Noticias posiciones (titulares Alpaca y Finviz): sin noticia negativa grave. ABBV RECOM 1.62, target 321.92 (+9.8%); 293.21, RSI 58. KO RECOM 1.77, target 101.85 (+7.4%), Freedom Broker sube target (12/28); 94.86, RSI 53. Próximo earnings de ambas sin confirmar.
+- Idea informativa, CONDICIONADA a SPY > SMA200 (si no, G11 la bloquea):
+  - PG ~175 (+16% sobre SMA200, +3.8% sobre SMA50, RSI 59). RECOM 2.00 (G13 ok); target 182.43 (+4.2%, G14 ok pero margen escaso); earnings 2027-01-22 pre-apertura, confirmado por P&G vía Finviz (G15 ok); sin noticia negativa, upgrade Piper 12/16 con target 194 (G17 ok). Stop ~168.5 (bajo SMA50 168.95 y mínimo 20d 169.69; -3.8%). Tope 5% = 26 acciones (~$4.55k). Contra: no es un retroceso profundo y la distancia al target es similar al riesgo (~1:1). Convicción moderada.
+- Descartadas: LLY (RECOM 1.56, target 1,572, pero fecha de earnings sin anunciar -> G15 fallo-cerrado); V (RECOM 1.43, target 464 = +3.9%, +6% sobre SMA50, fecha sin confirmar). Semis: G17 (exportación a China).
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
