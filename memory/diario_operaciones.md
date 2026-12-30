@@ -170,3 +170,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 - Sin fills desde 12/17. Equity $91,975 (-0.01% vs last_equity $91,986), efectivo $82,646. ABBV +1.2%, KO -0.1% (precios Alpaca).
 - Detectado: stop ABBV subido 267.70 -> 275.50 el 12/28 16:01 UTC (trailing, solo sube). Stops GTC verificados: ABBV 275.50, KO 88.50.
 - Nuevas semana 12/28: 0 de 3. Régimen AL FILO (SPY +0.16% sobre SMA200 al cierre; +0.03% en pre-mercado). Sin órdenes en pre-mercado.
+
+## 2026-12-30 (pre-mercado)
+- Sin fills desde 12/17. Equity $91,987 (-0.02% vs last_equity $92,007), efectivo $82,646. ABBV +1.9%, KO -0.6% (precios Alpaca). Stops GTC verificados: ABBV 275.50, KO 88.50.
+- Nuevas semana 12/28: 0 de 3. Régimen BAJISTA al filo (SPY -0.20% bajo SMA200 al cierre; -0.15% en pre-mercado). Sin órdenes en pre-mercado.

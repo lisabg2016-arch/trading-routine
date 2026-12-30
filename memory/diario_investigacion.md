@@ -254,3 +254,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - PG ~175 (+16% sobre SMA200, +3.8% sobre SMA50, RSI 59). RECOM 2.00 (G13 ok); target 182.43 (+4.2%, G14 ok pero margen escaso); earnings 2027-01-22 pre-apertura, confirmado por P&G vía Finviz (G15 ok); sin noticia negativa, upgrade Piper 12/16 con target 194 (G17 ok). Stop ~168.5 (bajo SMA50 168.95 y mínimo 20d 169.69; -3.8%). Tope 5% = 26 acciones (~$4.55k). Contra: no es un retroceso profundo y la distancia al target es similar al riesgo (~1:1). Convicción moderada.
 - Descartadas: LLY (RECOM 1.56, target 1,572, pero fecha de earnings sin anunciar -> G15 fallo-cerrado); V (RECOM 1.43, target 464 = +3.9%, +6% sobre SMA50, fecha sin confirmar). Semis: G17 (exportación a China).
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
+
+## 2026-12-30 (pre-mercado)
+- Contexto: SPY 736.27 (cierre SIP 12/29, -0.3%) VUELVE A CERRAR BAJO la SMA200 sin ajustar 737.77 (-0.20%), tras 2 cierres arriba; sigue +0.36% sobre la ajustada 733.66 (métodos OPUESTOS otra vez). Pre-mercado 736.64 (11:45 UTC) = -0.15%. RSI 55. QQQ 674.72 (-0.6%), -2.1% bajo SMA200; pre 676.98.
+- Consecuencia: con el criterio sin ajustar, G11 bloquea compras nuevas y el core sigue en efectivo. SPY necesita ~+0.15% para cruzar: puede pasar intradía.
+- Macro (CNBC, 6:49 ET): futuros S&P ~+0.1%, Nasdaq-100 +0.3%. MINUTAS DE LA FED hoy 14:00 ET; mercado da ~84% a otra subida en enero (tasa 4.00-4.25%); 10 años ~5.08%. Volumen bajo por fiestas. 12/31 sesión normal; 1/1 cerrado (calendario Alpaca).
+- Noticias posiciones: sin noticia negativa grave. ABBV RECOM 1.62, target 321.92; reenvió trenibotE a la FDA (12/22) y licenció activo de obesidad por $2.2B (12/21); 295.04, RSI 60. KO target 101.85, BofA lo sube a 107 (12/28); 94.70, RSI 52. Próximo earnings de ambas sin confirmar.
+- Ideas informativas, CONDICIONADAS a SPY > SMA200 (hoy G11 las bloquea):
+  - PG ~175 (+3.6% sobre SMA50, RSI 59). RECOM 2.00 (leído 12/29), target 182.43 (+4.3%, margen escaso), earnings 1/22 pre-apertura, sin noticia negativa. Stop ~168.5 (-3.7%). Tope 5% = 26 acciones. Riesgo/beneficio ~1:1.
+  - COP ~139 (+10% sobre SMA200, +1.2% sobre SMA50, RSI 60). RECOM 1.86, target 155.43 (+12%), earnings 2/4 según la empresa (Finviz), sin noticia negativa reciente vista. Stop máx -8% ~128. Tope 5% = 33 acciones. Contra: +5.4% en 5 días por petróleo/Cuba, no es un retroceso; mejor esperar pullback.
+- Descartadas: LLY y V (fecha de earnings sin confirmar al 12/29, no re-verificada hoy -> G15). Semis: débiles y G17. JNJ: acuerdo de talco de $5.5B, tesis ya rota.
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
