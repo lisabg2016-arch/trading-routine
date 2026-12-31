@@ -265,3 +265,14 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - COP ~139 (+10% sobre SMA200, +1.2% sobre SMA50, RSI 60). RECOM 1.86, target 155.43 (+12%), earnings 2/4 según la empresa (Finviz), sin noticia negativa reciente vista. Stop máx -8% ~128. Tope 5% = 33 acciones. Contra: +5.4% en 5 días por petróleo/Cuba, no es un retroceso; mejor esperar pullback.
 - Descartadas: LLY y V (fecha de earnings sin confirmar al 12/29, no re-verificada hoy -> G15). Semis: débiles y G17. JNJ: acuerdo de talco de $5.5B, tesis ya rota.
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
+
+## 2026-12-31 (pre-mercado)
+- Contexto: SPY 729.61 (cierre SIP 12/30, -0.9%), -1.15% bajo SMA200 738.07 sin ajustar y -0.60% bajo la ajustada 733.99: los DOS métodos coinciden hoy en BAJISTA (2º cierre seguido abajo sin ajustar). Pre-mercado ~727.25 (11:45 UTC, SIP) = ~-1.5%. RSI 51. QQQ 669.63 (-0.75%), -2.9% bajo SMA200; pre ~666.75.
+- Consecuencia: G11 bloquea compras nuevas y el core sigue en efectivo. SPY necesitaría ~+1.5% desde el pre-mercado para cruzar.
+- Macro (Benzinga vía buscador, una sola fuente; artículo no accesible, 403): futuros a la baja tras las minutas de la Fed, que apuntan a posibles subidas adicionales. Tasa 4.00-4.25%. Hoy sesión completa hasta 16:00 ET; mañana 1/1 cerrado; reabre lunes 1/4 (calendario Alpaca).
+- Noticias posiciones (titulares Alpaca y Finviz): sin noticia negativa grave nueva. ABBV RECOM 1.62, target 321.92 (+10%); 291.99, RSI 54, stop a -5.6%. KO RECOM 1.77, target 101.85 (+8%); 94.11, RSI 48, stop a -6.0%; Deutsche Bank la bajó a Hold el 12/4. Próximo earnings de ambas sin confirmar.
+- Ideas: ninguna operable (G11). En seguimiento si el régimen cambia:
+  - PG 173.85 (+2.4% sobre SMA50, RSI 54). RECOM 2.00, target 182.43 (+4.9%), earnings 1/22 pre-apertura, sin noticia negativa vista.
+  - COP 138.39 (+0.2% sobre SMA50, RSI 57). RECOM 1.86, target 155.43 (+12%), earnings 2/4. Un director vendió >$3.2M en acciones (12/31).
+- Aviso: la Revisión Semanal cae en viernes 1/1 (mercado cerrado); los datos de la semana quedan completos con el cierre de hoy.
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
