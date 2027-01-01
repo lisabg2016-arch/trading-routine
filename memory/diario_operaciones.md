@@ -178,3 +178,7 @@ Registro de cada operación. La rutina agrega una fila cuando compra o vende.
 ## 2026-12-31 (pre-mercado)
 - Sin fills desde 12/17. Equity $91,932 (+0.00% vs last_equity $91,930), efectivo $82,646. ABBV +1.0%, KO -0.9% (precios Alpaca). Stops GTC verificados: ABBV 275.50, KO 88.50.
 - Nuevas semana 12/28: 0 de 3. Régimen BAJISTA (SPY -1.15% bajo SMA200 al cierre; ~-1.5% en pre-mercado). Sin órdenes en pre-mercado.
+
+## 2027-01-01 (pre-mercado; mercado cerrado por Año Nuevo)
+- Sin fills desde 12/17. Equity $91,868 al cierre 12/31, efectivo $82,646. ABBV +0.5%, KO -1.7%. Stops GTC verificados: ABBV 275.50, KO 88.50.
+- Semana 12/28: 0 de 3 nuevas. Equity -0.08% (desde $91,938 del 12/24) vs SPY -2.27% (740.23 -> 723.41, solo precio); la diferencia viene de tener ~90% en efectivo. Régimen BAJISTA. Sin órdenes.

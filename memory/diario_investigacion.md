@@ -276,3 +276,11 @@ Notas de la rutina de pre-mercado: catalizadores, noticias, ideas de trade, y pr
   - COP 138.39 (+0.2% sobre SMA50, RSI 57). RECOM 1.86, target 155.43 (+12%), earnings 2/4. Un director vendió >$3.2M en acciones (12/31).
 - Aviso: la Revisión Semanal cae en viernes 1/1 (mercado cerrado); los datos de la semana quedan completos con el cierre de hoy.
 - Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
+
+## 2027-01-01 (pre-mercado; MERCADO CERRADO por Año Nuevo, reabre lunes 1/4)
+- Contexto: SPY 723.41 (cierre SIP 12/31, -0.85%), -2.02% bajo SMA200 738.34 sin ajustar y -1.48% bajo la ajustada 734.29: BAJISTA con los dos métodos. 1.7% bajo SMA50, RSI 48. QQQ 662.52 (-1.06%), -4.0% bajo SMA200.
+- Consecuencia: G11 bloquea compras nuevas y el core sigue en efectivo. SPY necesita ~+2.1% para volver a su SMA200.
+- Noticias posiciones (Alpaca news desde 12/31): ABBV y KO sin titulares; la búsqueda web no dio nada actual. ABBV 290.78 (+0.4% sobre SMA50, RSI 52; stop a -5.3%). KO 93.24 (-2.0% bajo SMA50, RSI 43; stop a -5.1%), se debilita.
+- Otras (solo titulares): energía sube por posibles ataques de EEUU a Irán (XOM +1.2%, CVX +1.3%, COP +0.7%); demanda colectiva contra NVDA (G17); Citi bajó target de JPM a 332 desde 350 (G17).
+- Ideas: ninguna operable (G11). En seguimiento si cambia el régimen: PG 172.63 (+1.6% sobre SMA50, RSI 50) y COP 139.42 (+1.1%, RSI 59). RECOM/target/earnings NO re-verificados hoy (últimos datos: 12/31).
+- Pendiente de decisión humana: (1) SMA200 ajustada o sin ajustar; (2) banda ±1% para el core.
